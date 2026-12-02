@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Task completion notifier",
-    "description": "When a turn finishes, a white card slides in at the lower-right corner: a mature whale-girl sticker on the left, the task name and elapsed time on the right. Long names scroll sideways, failures switch to a face-palm sticker, and stacked cards move up instead of overlapping. Click a card to jump to that session and bring the window forward; set style to toast for the plain system notification.",
+    "title": "Whale Girl Helper · task complete notifier",
+    "description": "Your task finished quietly, and the little whale girl is here to tell you~ When a turn ends, a soft white card slides in at the lower-right corner: a matured whale-girl sticker on the left, the task name and elapsed time on the right. Long names stroll back and forth on their own; if the run failed, she switches to a face-palm expression to cheer you up. Several cards stack up neatly instead of squishing together. Give one a gentle tap and it zips back to that session, bringing the window front and center; set style to toast for a quieter system notification~",
     "detail": "docs/DETAIL.md"
   }
 }

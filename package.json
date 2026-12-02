@@ -1,6 +1,6 @@
 {
   "name": "dsh-whale-notifier",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "DeepSeek Harness task-completion notifier with a whale-sticker WPF card: task name, elapsed time, stacked cards, and click-to-jump back to the session. Windows desktop only.",
   "keywords": [
     "deepseek-harness",
@@ -15,7 +15,16 @@
     "sticker",
     "wpf",
     "windows",
-    "agent"
+    "agent",
+    "jump-to-session",
+    "sound",
+    "toast",
+    "task-notification",
+    "任务完成",
+    "提醒",
+    "鲸娘",
+    "贴纸",
+    "通知"
   ],
   "homepage": "https://github.com/yyywaiwaiwia/dsh-whale-notifier#readme",
   "bugs": { "url": "https://github.com/yyywaiwaiwia/dsh-whale-notifier/issues" },
@@ -46,7 +55,8 @@
     "docs",
     "icon.svg",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "market-index.json"
   ],
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
