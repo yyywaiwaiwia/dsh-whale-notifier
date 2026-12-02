@@ -1,0 +1,4 @@
+- insert:
+    - id: task-notifier
+      name: 'dsh-whale-notifier'
+      config: {}
