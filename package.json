@@ -1,6 +1,6 @@
 {
   "name": "dsh-whale-notifier",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "DeepSeek Harness task-completion notifier with a whale-sticker WPF card: task name, elapsed time, stacked cards, and click-to-jump back to the session. Windows desktop only.",
   "keywords": [
     "deepseek-harness",
