@@ -76,6 +76,15 @@ dsh plugin --profile web add dsh-whale-notifier
 - 权限：只读任务结束事件、在临时目录写少量状态文件；无外部网络服务
 - 已知限制：macOS / Linux 下不弹卡片
 
+## 💬 用得顺不顺？跟鲸娘说说
+
+装了之后有任何想法，直接到仓库开个小 Issue，惊鸿客会收到提醒：
+
+- 想加新表情、改卡片手感、调弹卡时机 → [提个 Issue](https://github.com/yyywaiwaiwia/dsh-whale-notifier/issues/new)
+- 卡片不弹、点了不跳会话 → 也提 Issue，带上 DSH 版本和系统，好排查
+
+你的每一条意见鲸娘都会认真看～
+
 ## 开发
 
 ```bash
